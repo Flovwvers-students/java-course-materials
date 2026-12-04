@@ -7,6 +7,7 @@
 - [Кодстайл](code-style/README.md)
 - [Лабораторные №1 и №2](labs/README.md)
 - [Практика №3: программирование потоков в Java](practice/practice-03-threads.md)
+- [Индивидуальные задания по Java: оригинал методички (PDF)](practice/practice-02-individual-assignments.pdf)
 - [Сдача лабораторных через GitHub](git/lab-submission.md)
 - [Исправления, конфликты и повторная проверка](git/fixing-submission.md)
 - [Шаблон отчёта и таблица ИИ](templates/lab-report.md)
